@@ -6,7 +6,7 @@
     <title>exusxt — Desktop apps, open source &amp; N64 homebrew</title>
     <meta
       name="description"
-      content="exusxt builds cross-platform desktop apps and open-source tools — network scanners, video downloaders and a whole toolkit for the N64's SummerCart64. All projects are free, MIT licensed and public on GitHub."
+      content="exusxt builds cross-platform desktop apps and open-source tools — network scanners, video downloaders and a whole toolkit for the N64's SummerCart64, plus Stadion DS for dual-screen Android handhelds. All projects are free and public on GitHub, most of them MIT licensed."
     />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -71,8 +71,8 @@
           </h1>
           <p class="lede">
             I'm exusxt — a developer who likes turning useful tools into polished, cross-platform
-            apps. Network scanners, video downloaders and a whole SummerCart64 toolkit, all free and
-            open source.
+            apps. Network scanners, video downloaders, a whole SummerCart64 toolkit and Pokémon
+            Stadium on dual-screen handhelds, all free and open source.
           </p>
           <div class="hero-actions">
             <a
@@ -98,8 +98,9 @@
           <div class="hero-meta">
             <span class="chip">TypeScript · Electron</span>
             <span class="chip">C# · .NET</span>
-            <span class="chip">12 public repositories</span>
-            <span class="chip">MIT licensed</span>
+            <span class="chip">Android · C / C++</span>
+            <span class="chip">19 public repositories</span>
+            <span class="chip">Mostly MIT licensed</span>
           </div>
         </div>
       </section>
@@ -141,7 +142,7 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="M9 12l2 2 4-4" /></svg>
               </div>
               <h3>Open source by default</h3>
-              <p>Everything I publish is MIT licensed, free to use and without telemetry. If it's useful, I want people to use it.</p>
+              <p>Everything I publish is free to use and without telemetry, most of it MIT licensed. If it's useful, I want people to use it.</p>
             </div>
           </div>
         </div>
@@ -152,10 +153,29 @@
           <div class="section-head reveal">
             <span class="kicker">Featured</span>
             <h2>Flagship projects</h2>
-            <p>Four projects with their own sites, docs and release builds — pick any and download it free.</p>
+            <p>Six projects with their own sites, docs and release builds — pick any and download it free.</p>
           </div>
 
           <div class="proj-grid">
+            <div class="proj reveal">
+              <div class="icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="9" rx="2" /><rect x="5" y="13" width="14" height="9" rx="2" /><path d="M10 17.5h4" /></svg>
+              </div>
+              <h3>Stadion DS</h3>
+              <p>Android fork of <a href="https://github.com/team-hippodrome/stadion" target="_blank" rel="noopener">Stadion</a> by team hippodrome, a native port of Pokémon Stadium, made for dual-screen handhelds like the AYN Thor. Touch battle panel, Pokédex and type chart on the lower screen, plus optional HD texture packs. Bring your own ROM, none is included.</p>
+              <div class="proj-chips">
+                <span class="chip">Android</span>
+                <span class="chip">C</span>
+                <span class="chip">N64</span>
+                <span class="chip">MIT</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://github.com/exusxt/stadion-ds" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://exusxt.github.io/stadion-ds/" target="_blank" rel="noopener">Website</a>
+                <a href="https://github.com/exusxt/stadion-ds/releases" target="_blank" rel="noopener">Releases</a>
+              </div>
+            </div>
+
             <div class="proj reveal">
               <div class="icon">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
@@ -227,6 +247,24 @@
                 <a href="https://github.com/exusxt/Summer-Breeze-GUI/releases" target="_blank" rel="noopener">Releases</a>
               </div>
             </div>
+
+            <div class="proj reveal">
+              <div class="icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></svg>
+              </div>
+              <h3>LPMP3A</h3>
+              <p>Leonida Player MP3 Assistant: import, convert and tag your music, fix covers, then send a correctly formatted library to Leonida Player on the PS5 over FTP.</p>
+              <div class="proj-chips">
+                <span class="chip">TypeScript</span>
+                <span class="chip">Electron</span>
+                <span class="chip">PS5</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://github.com/exusxt/LPMP3A" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://exusxt.github.io/LPMP3A/" target="_blank" rel="noopener">Website</a>
+                <a href="https://github.com/exusxt/LPMP3A/releases" target="_blank" rel="noopener">Releases</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -240,6 +278,21 @@
           </div>
 
           <div class="mini-grid">
+            <div class="mini reveal">
+              <h3>FastExplorer</h3>
+              <p>Windows file manager with a translucent Fluent shell, real tabs and a native C++ copy engine. Pre-release.</p>
+              <div class="mini-meta"><span class="chip">C# · C++</span><a href="https://github.com/exusxt/FastExplorer" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+            <div class="mini reveal">
+              <h3>Pokémon Stadium Recomp</h3>
+              <p>Android fork of <a href="https://github.com/bearfeet0511/PokemonStadiumRecomp" target="_blank" rel="noopener">PokemonStadiumRecomp</a> with a dual-screen battle panel for the AYN Thor and five languages. Needs your own US v1.0 ROM.</p>
+              <div class="mini-meta"><span class="chip">GPL-3.0</span><a href="https://github.com/exusxt/PokemonStadiumRecomp" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+            <div class="mini reveal">
+              <h3>NVtopps Log Disabler</h3>
+              <p>Small Windows tool that turns the faulty NVIDIA <code>_nvtopps</code> logging off or on again, to stop it wearing out your SSD.</p>
+              <div class="mini-meta"><span class="chip">C</span><a href="https://github.com/exusxt/nvtopps_log_disabler" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
             <div class="mini reveal">
               <h3>ARM64onX86</h3>
               <p>Run Windows 11 ARM64 virtual machines on x86 PCs, built around QEMU.</p>
@@ -296,6 +349,8 @@
             <span class="chip chip-big">C#</span>
             <span class="chip chip-big">.NET</span>
             <span class="chip chip-big">WPF</span>
+            <span class="chip chip-big">C / C++</span>
+            <span class="chip chip-big">Android</span>
             <span class="chip chip-big">yt-dlp &amp; ffmpeg</span>
             <span class="chip chip-big">QEMU</span>
             <span class="chip chip-big">Git &amp; GitHub</span>
@@ -319,7 +374,7 @@
           <div class="cta reveal">
             <h2>Want to see the code?</h2>
             <p>
-              Every repository is public, MIT licensed and free to use. Grab anything that looks useful.
+              Every repository here is public and free to use, most of them MIT licensed. Grab anything that looks useful.
             </p>
             <a
               class="btn btn-primary animate-glow"
@@ -343,10 +398,10 @@
         <ul class="footer-links">
           <li><a href="https://github.com/exusxt" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://github.com/exusxt?tab=repositories" target="_blank" rel="noopener">Repositories</a></li>
-          <li><a href="https://github.com/exusxt/exusxt" target="_blank" rel="noopener">This repo</a></li>
-          <li><a href="https://github.com/exusxt/exusxt/blob/main/LICENSE" target="_blank" rel="noopener">License</a></li>
+          <li><a href="https://github.com/exusxt/exusxt.github.io" target="_blank" rel="noopener">This repo</a></li>
+          <li><a href="https://github.com/exusxt/exusxt.github.io/blob/main/LICENSE" target="_blank" rel="noopener">License</a></li>
         </ul>
-        <span class="legal">exusxt — building open-source software · MIT</span>
+        <span class="legal">exusxt — building open-source software</span>
       </div>
     </footer>
 
